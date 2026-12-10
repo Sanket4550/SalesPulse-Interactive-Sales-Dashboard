@@ -55,6 +55,10 @@ The dashboard helps analyse overall sales performance, customer behaviour, regio
 - Interactive filters and slicers.
 
 ## 👨‍💻 Author
+**Sanket Divate**
+
+- GitHub Profile: [Sanket4550](https://github.com/Sanket4550)
+- LinkedIn: [Sanket Divate](https://www.linkedin.com/in/sanket-divate-2510b2347/)
 
 Developed as a Data Analytics and Business Intelligence portfolio project.
 
